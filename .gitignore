@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+
+# MongoDB server (large file)
+mongodb-win32-x86_64-windows-7.0.6/
+mongodb.zip
+mongodb-installer.msi
+
+# MongoDB data directory
+data/
+
+# NPM cache
+npm-cache/
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
